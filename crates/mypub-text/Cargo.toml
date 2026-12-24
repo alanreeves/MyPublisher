@@ -1,0 +1,8 @@
+[package]
+name = "mypub-text"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+mypub-model = { workspace = true }
+serde = { workspace = true }

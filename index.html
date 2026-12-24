@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#077568" />
+    <meta name="description" content="MyPublisher — Pure-Rust Offline Desktop Publishing Progressive Web App" />
+    <title>MyPublisher</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/icon-192.svg" />
+    <link data-trunk rel="copy-file" href="manifest.webmanifest" />
+    <link data-trunk rel="copy-file" href="sw.js" />
+    <link data-trunk rel="copy-dir" href="assets" />
+    <link rel="stylesheet" href="assets/styles/fluent-publisher.css" />
+    <link data-trunk rel="rust" href="crates/mypub-app/Cargo.toml" data-wasm-opt="0" />
+</head>
+<body>
+    <noscript>MyPublisher requires WebAssembly and JavaScript enabled to run.</noscript>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('./sw.js').catch(function () {});
+            });
+        }
+    </script>
+</body>
+</html>

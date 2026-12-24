@@ -1,0 +1,9 @@
+[package]
+name = "mypub-check"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+mypub-model = { workspace = true }
+mypub-text = { workspace = true }
+serde = { workspace = true }

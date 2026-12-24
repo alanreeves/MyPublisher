@@ -1,0 +1,52 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/mypub-model",
+    "crates/mypub-text",
+    "crates/mypub-layout",
+    "crates/mypub-render",
+    "crates/mypub-io",
+    "crates/mypub-check",
+    "crates/mypub-templates",
+    "crates/mypub-tutorial",
+    "crates/mypub-app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["MyPublisher Contributors"]
+license = "MIT"
+description = "MyPublisher — Pure-Rust WebAssembly PWA Desktop Publishing Suite"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+pdf-writer = "0.12"
+csv = "1"
+base64 = "0.22"
+tiny-skia = "0.11"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+kurbo = "0.11"
+leptos = { version = "0.7", features = ["csr"] }
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+web-sys = "0.3"
+console_error_panic_hook = "0.1"
+
+mypub-model = { path = "crates/mypub-model" }
+mypub-text = { path = "crates/mypub-text" }
+mypub-layout = { path = "crates/mypub-layout" }
+mypub-render = { path = "crates/mypub-render" }
+mypub-io = { path = "crates/mypub-io" }
+mypub-check = { path = "crates/mypub-check" }
+mypub-templates = { path = "crates/mypub-templates" }
+mypub-tutorial = { path = "crates/mypub-tutorial" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"

@@ -1,0 +1,62 @@
+[package]
+name = "mypub-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+mypub-model = { workspace = true }
+mypub-text = { workspace = true }
+mypub-layout = { workspace = true }
+mypub-render = { workspace = true }
+mypub-io = { workspace = true }
+mypub-check = { workspace = true }
+mypub-templates = { workspace = true }
+mypub-tutorial = { workspace = true }
+leptos = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+base64 = { workspace = true }
+image = { workspace = true }
+wasm-bindgen = { workspace = true }
+wasm-bindgen-futures = { workspace = true }
+js-sys = { workspace = true }
+console_error_panic_hook = { workspace = true }
+web-sys = { workspace = true, features = [
+    "Window",
+    "Document",
+    "Element",
+    "HtmlElement",
+    "HtmlCanvasElement",
+    "CanvasRenderingContext2d",
+    "HtmlInputElement",
+    "HtmlTextAreaElement",
+    "HtmlSelectElement",
+    "HtmlAnchorElement",
+    "Event",
+    "EventTarget",
+    "MouseEvent",
+    "PointerEvent",
+    "WheelEvent",
+    "KeyboardEvent",
+    "FocusEvent",
+    "InputEvent",
+    "DragEvent",
+    "DataTransfer",
+    "FileList",
+    "File",
+    "Blob",
+    "BlobPropertyBag",
+    "Url",
+    "DomRect",
+    "Navigator",
+    "Clipboard",
+    "Storage",
+    "IdbFactory",
+    "IdbOpenDbRequest",
+    "IdbDatabase",
+    "IdbTransaction",
+    "IdbTransactionMode",
+    "IdbObjectStore",
+    "IdbRequest",
+    "Performance",
+] }

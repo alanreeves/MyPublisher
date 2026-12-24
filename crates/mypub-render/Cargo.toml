@@ -1,0 +1,24 @@
+[package]
+name = "mypub-render"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+mypub-model = { workspace = true }
+mypub-text = { workspace = true }
+mypub-layout = { workspace = true }
+tiny-skia = { workspace = true }
+image = { workspace = true }
+base64 = { workspace = true }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen = { workspace = true }
+js-sys = { workspace = true }
+web-sys = { workspace = true, features = [
+    "HtmlCanvasElement",
+    "CanvasRenderingContext2d",
+    "CanvasGradient",
+    "HtmlImageElement",
+    "ImageData",
+    "TextMetrics",
+] }

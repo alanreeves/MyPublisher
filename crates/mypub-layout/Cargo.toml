@@ -1,0 +1,9 @@
+[package]
+name = "mypub-layout"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+mypub-model = { workspace = true }
+mypub-text = { workspace = true }
+kurbo = { workspace = true }

@@ -1,0 +1,34 @@
+{
+  "name": "MyPublisher — Desktop Publishing",
+  "short_name": "MyPublisher",
+  "description": "Pure-Rust offline-first Desktop Publishing PWA modeled after Microsoft Publisher (Office 2019–2021 / Microsoft 365).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f2f1",
+  "theme_color": "#077568",
+  "orientation": "any",
+  "categories": ["productivity", "design", "utilities"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/vnd.mypublisher.publication+zip": [".mypub", ".mypubt"]
+      }
+    }
+  ]
+}
